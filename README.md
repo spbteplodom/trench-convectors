@@ -6,6 +6,8 @@
 
 [Подбор внутрипольного конвектора](https://spbteplodom.com/vstraivaemye-vnutripolnie-konvektory?utm_source=github&utm_medium=referral&utm_campaign=trench_guide&utm_content=index_md) · [Справочник на сайте](https://spbteplodom.com/spravochnik-konvektorov)
 
+**[Справочник по семи маркам внутрипольных конвекторов](Teplodom-Brands.md)** — сравнение серий с вентилятором и без него, ссылки на паспорта и каталоги производителей.
+
 **[50 вопросов и ответов о внутрипольных конвекторах и решётках](FAQ.md)** — от выбора мощности до согласования формы ламелей.
 
 ## Что измерить перед заказом конвектора в пол
